@@ -1,0 +1,5 @@
+sample,environment,observed_taxa,shannon_index
+sample1,Hot spring,12,2.127885
+sample2,Hot spring,17,2.19
+sample3,Deep-sea water,12,2.17
+sample4,Deep-sea water,14,2.288620

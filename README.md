@@ -193,6 +193,64 @@ Tools:
 - [Prodigal](https://github.com/hyattpd/Prodigal)
 - [eggNOG-mapper](https://github.com/eggnogdb/eggnog-mapper)
 
+
+## Results and Visualizations
+
+### 1. Alpha Diversity
+
+Shannon diversity comparison between Hot Spring and Ocean samples.
+
+![Alpha Diversity](figures/diversity/alpha_diversity.png)
+
+### 2. Beta Diversity
+
+Principal Coordinates Analysis (PCoA) based on two distance metrics.
+
+**Bray-Curtis distance**
+
+![PCoA Bray-Curtis](figures/ordination/pcoa_bray_curtis.png)
+
+**Euclidean distance**
+
+![PCoA Euclidean](figures/ordination/pcoa_euclidean.png)
+
+### 3. Taxonomic Composition
+
+**Taxonomic abundance heatmap**
+
+![Taxonomic Heatmap](figures/taxonomy/taxonomic_heatmap.png)
+
+**Top 10 most abundant bacterial taxa**
+
+![Top 10 Taxa](figures/taxonomy/top10_taxa.png)
+
+### 4. Functional Analysis
+
+**Top 10 COG categories**
+
+![COG Categories](figures/functional/cog_top10.png)
+
+**COG functional category heatmap**
+
+![COG Heatmap](figures/functional/cog_heatmap.png)
+
+**Top 10 KEGG categories**
+
+![KEGG Categories](figures/functional/kegg_top10.png)
+
+**Stress and environmental adaptation genes**
+
+![Stress Adaptation Genes](figures/functional/stress_adaptation_genes.png)
+
+
+## Data and Results
+
+Processed analysis results are available in the `results/` directory:
+
+- [Kraken2 classification summary](results/kraken2_classification.csv)
+- [Alpha diversity metrics](results/alpha_diversity.csv)
+- [Preliminary taxonomic abundance](results/preliminary_taxa.csv)
+
 ## Key Findings
 
 The analysis provided several initial observations:
